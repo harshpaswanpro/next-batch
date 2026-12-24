@@ -1,0 +1,17 @@
+# Everything here is made up. I had no company data.
+catalogue: 150            # products the bakery can make
+runs: 20                  # product runs in one night
+minutes: [18, 42]         # line time of one run
+oven: [160, 170, 180, 190, 200, 210, 220, 230]   # degrees C
+egg: 0.45                 # share of products with egg
+nuts: 0.25                # share of products with nuts
+cocoa: 0.25               # share of products with cocoa
+base: 4                   # minutes to change trays and labels
+heat: 1.2                 # minutes to heat the oven by 10 degrees
+cool: 2.5                 # minutes to cool it by 10 degrees
+wash: 30                  # full wash, before a product that must be free of egg or nuts
+wipe: 8                   # quick clean, from a cocoa product to a light one
+start: 20                 # the line starts at 20:00
+trucks: [[4, 0.35], [8, 0.35], [12, 0.3]]        # hour each truck leaves, share of runs
+late_cost: 60             # the planner treats one missed truck as this many lost minutes, plus the delay
+days: 60

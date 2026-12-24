@@ -1,0 +1,1 @@
+{"catalogue": 150, "runs": 20, "minutes": [18, 42], "oven": [160, 170, 180, 190, 200, 210, 220, 230], "egg": 0.45, "nuts": 0.25, "cocoa": 0.25, "base": 4, "heat": 1.2, "cool": 2.5, "wash": 30, "wipe": 8, "start": 20, "trucks": [[4, 0.35], [8, 0.35], [12, 0.3]], "late_cost": 60, "days": 60}
