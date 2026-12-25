@@ -4,7 +4,11 @@ A bakery line makes many products in one night. If a product has egg or nuts and
 
 **[Open the bakery](https://harshpaswanpro.github.io/next-batch/)**
 
-![A bakery at night during a full wash: racks wait on the left, a tunnel oven stands in the middle, and three trucks wait on the right.](assets/bake.png)
+![The bakery at night: a cream tunnel oven on a long belt, three trucks at the doors, and a rail of paper order tickets below.](assets/bakery.jpg)
+
+You run one night. Pick the next ticket, watch the oven heat, cool or get washed, and see which crates reach their truck. At the end your night is compared with the planner.
+
+![The end of a night at the loading doors: two crates missed the 4 am truck.](assets/dispatch.jpg)
 
 ## What it found
 
@@ -29,7 +33,7 @@ One line, 20 products a night out of a list of 150, three trucks. Average of 60 
 - `src/bake/model.py` adds up the time lost between two products: 4 minutes for trays and labels, plus the longer of cleaning and heating or cooling the oven.
 - Egg and nuts are treated as allergens. After a product that has one, a product without it needs a full wash. After cocoa, a light product needs a quick clean.
 - The planned order starts from two sensible orders and moves one product at a time to a better place until no single move helps. A missed truck counts as an hour lost. This finds a good order, not always the best one.
-- `web/` runs the same model in the browser. A test checks that it gives the same orders as Python.
+- `web/` runs the same model in the browser, in a 3D bakery made in code with three.js (`bakery.js`). A test checks that it gives the same orders as Python.
 
 ```
 pip install -e ".[dev]"
