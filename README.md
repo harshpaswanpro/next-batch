@@ -49,3 +49,5 @@ Everything is made up (`config.yml`): the products, recipes, oven temperatures, 
 The model has one line, no breakdowns, no proving time for dough and no staff breaks. The washing rule is only a simple example. A real bakery must follow its own checked allergen plan.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
