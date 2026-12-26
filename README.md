@@ -1,5 +1,7 @@
 # Next batch
 
+> **In what order should a bakery bake?** A planned order loses 3 hours a night to washing and waiting. Booking order loses 6.
+
 A bakery line makes many products in one night. If a product has egg or nuts and the next one must not, the whole line is washed. If the next one needs a cooler oven, everyone waits. So the baking order decides how much of the night is lost. This project compares four ways to choose that order, and lets you try your own.
 
 **[Open the bakery](https://harshpaswanpro.github.io/next-batch/)**
